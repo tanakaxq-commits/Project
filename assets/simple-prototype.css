@@ -29,3 +29,5 @@ button:not(.bare):not(.icon){border:1px solid var(--edge)}button,a{transition:no
 .ac-docs{font-family:Arial,sans-serif}
 .ac-docs h1,.ac-docs h2,.ac-docs h3{letter-spacing:normal}
 @media(max-width:740px){.simple-home{padding-top:24px}.simple-home h1{font-size:30px}.simple-modes{grid-template-columns:1fr}.simple-mode p{min-height:0}.simple-section{margin-top:24px}.top{gap:4px}.brand{font-size:20px}}
+
+.simple-section .project-download{display:inline-flex;align-items:center;margin:8px 0 0 10px;padding:10px 14px;border:1px solid var(--accent);border-radius:4px;color:var(--text);background:var(--panel);text-decoration:none;font-weight:600;line-height:1.4}.simple-section .project-download:hover,.simple-section .project-download:focus-visible{background:var(--accent);color:var(--ink)}@media(max-width:540px){.simple-section .project-download{display:flex;width:fit-content;margin-left:0}}
