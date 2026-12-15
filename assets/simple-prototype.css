@@ -1,0 +1,31 @@
+/* AirControl: simplified prototype interface */
+:root{font:15px/1.5 Arial,sans-serif;--wrap:min(92%,1100px);--head:66px;--accent:#5576a7;--hot:#3d5d8e;--ink:#fff}
+:root[data-theme=light]{--bg:#f4f4f4;--panel:#fff;--text:#202020;--soft:#555;--edge:#c9c9c9;--glass:#eaeaea;--accent:#365d92;--hot:#294b78;--ink:#fff}
+h1,h2,h3,.brand{font-family:Arial,sans-serif;letter-spacing:normal;font-weight:600}
+h2{font-size:23px}h3{font-size:18px}
+header,header.raised{background:var(--panel);border-bottom:1px solid var(--edge);box-shadow:none;backdrop-filter:none}
+.top{gap:16px}.brand{font-size:21px}.brand img{width:26px}
+button,input[type=text],textarea,.panel,.toolbar,.stage,.sheet,.board,.board button,.sample,.stats div,.ac-docs-note,.ac-docs-code{border-radius:4px!important;box-shadow:none!important}
+button:not(.bare):not(.icon){border:1px solid var(--edge)}button,a{transition:none!important}button:active{transform:none}
+.shade{backdrop-filter:none}.sheet{border:1px solid var(--edge)}
+.simple-home{overflow:visible;padding:36px 0 50px}
+.simple-home h1{font-size:34px;margin-bottom:12px}
+.simple-home h2{margin-bottom:14px}
+.simple-intro{max-width:760px;margin-bottom:32px;font-size:16px}
+.simple-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.simple-mode{border:1px solid var(--edge);background:var(--panel);padding:16px}
+.simple-mode p{margin:8px 0 14px;min-height:44px}
+.simple-mode button,.simple-section button{background:var(--accent);color:var(--ink);border:1px solid var(--accent)}
+.simple-section{margin-top:30px;padding-top:22px;border-top:1px solid var(--edge);max-width:850px}
+.simple-section p{margin-bottom:14px}
+.menuList .switchApp{background:var(--panel);border:1px solid var(--edge);border-radius:4px;box-shadow:none}
+.menuList .tileArt{background:none;box-shadow:none;border-radius:4px}
+.playground .create,.playground .pg-effects{background:var(--panel);border:1px solid var(--edge);border-radius:4px;backdrop-filter:none;box-shadow:none}
+.playground .pg-effects button{border-radius:3px}
+.playground .space>canvas{filter:saturate(.6)}
+.playground .swatch:is(:hover,[data-air]){transform:none}
+.paper{background-image:none;background-color:#b9b9b9}
+.board button{background:var(--glass);box-shadow:none}
+.ac-docs{font-family:Arial,sans-serif}
+.ac-docs h1,.ac-docs h2,.ac-docs h3{letter-spacing:normal}
+@media(max-width:740px){.simple-home{padding-top:24px}.simple-home h1{font-size:30px}.simple-modes{grid-template-columns:1fr}.simple-mode p{min-height:0}.simple-section{margin-top:24px}.top{gap:4px}.brand{font-size:20px}}

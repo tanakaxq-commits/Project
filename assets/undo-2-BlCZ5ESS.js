@@ -1,0 +1,1 @@
+import{c as o}from"./index-Gwx_M0W7.js";const s=[["path",{d:"M5 12h14",key:"1ays0h"}]],c=o("minus",s);const n=[["path",{d:"M9 14 4 9l5-5",key:"102s5s"}],["path",{d:"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11",key:"f3b9sd"}]],t=o("undo-2",n);export{c as M,t as U};
